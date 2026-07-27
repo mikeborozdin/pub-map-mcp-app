@@ -1,0 +1,16 @@
+package.json
+  h_53b7f270e5a67d 2-3,5
+README.md
+  h_53b7f270e5a67d 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "3bd82cf6e2bd4ae99725eb671cf7bf3b583e18c8",
+  "prompts": {},
+  "humans": {
+    "h_53b7f270e5a67d": {
+      "author": "Mike Borozdin <mike.borozdin@gmail.com>"
+    }
+  }
+}
