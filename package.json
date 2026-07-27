@@ -1,8 +1,8 @@
 {
-  "name": "my-app",
-  "version": "0.0.1",
+  "name": "pub-map-mcp-app",
+  "version": "1.0.0",
   "private": true,
-  "description": "Alpic MCP Server Template",
+  "description": "Pub Map MCP App",
   "type": "module",
   "scripts": {
     "dev": "skybridge dev",
