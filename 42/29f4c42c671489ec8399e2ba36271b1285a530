@@ -1,0 +1,21 @@
+package-lock.json
+  s_9ba67deae6e875::t_31675507e7dfc2 1-7697
+package.json
+  s_9ba67deae6e875::t_c3201be25aa4f7 1-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "4229f4c42c671489ec8399e2ba36271b1285a530",
+  "prompts": {},
+  "sessions": {
+    "s_9ba67deae6e875": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "38589a63-1635-4ad1-9fe0-16dafd13ed6e",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Mike Borozdin <mike.borozdin@gmail.com>"
+    }
+  }
+}
